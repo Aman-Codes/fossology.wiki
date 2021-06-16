@@ -2,4 +2,4 @@
 
 ## Red-Grey Theme
 
-![about](./images/wireframes/redGray/about.jpg)
+![about](images\wireframes\redGrey\about.jpg)
