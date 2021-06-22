@@ -6,9 +6,10 @@
 - Decided the libraries to be used
 - Finalized the architecture of the codebase
 - Created a pull request to add the folder structure in the main branch
+- Added storage helper functions for cookies and local storage
 
 
-Proposed Folder Structure:
+## Proposed Folder Structure:
 
 ```
 |-- public
@@ -36,3 +37,7 @@ Proposed Folder Structure:
       |-- index.js // entrypoint      
 |-- package.json
 ```
+
+## Pull requests
+
+- [feat(structure): add folder structure](https://github.com/fossology/FOSSologyUI/pull/2)
