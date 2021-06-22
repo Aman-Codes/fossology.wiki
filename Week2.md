@@ -22,7 +22,7 @@
 
 ## Screenshot of added page
 
-![help overview page](images/pages/helpOverview.PNG)
+![help overview page](images/pages/helpOverview.png)
 
 
 ## Pull requests

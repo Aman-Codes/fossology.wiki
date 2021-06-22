@@ -4,7 +4,7 @@
 
 ## Screenshot of added pages
 
-![help license browser page](images/pages/licenseBrowser.PNG)
+![help license browser page](images/pages/licenseBrowser.png)
 
 
 ## Pull requests
