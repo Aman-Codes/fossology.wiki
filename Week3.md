@@ -18,8 +18,17 @@
 
 ![upload Instruction page](images/pages/uploadInstruction.png)
 
-![Third Party License page](images/pages/thirdPartyLicense.png)
+![login page](images/pages/login/login.png)
 
+![hidden Login Form page](images/pages/login/hiddenLoginForm.png)
+
+![loading spinner page](images/pages/login/loadingSpinner.png)
+
+![login error page](images/pages/login/loginError.png)
+
+![login page](images/pages/login/login.png)
+
+![logout page](images/pages/login/logout.png)
 
 ## Pull requests
 
