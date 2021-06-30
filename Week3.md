@@ -20,7 +20,7 @@
 
 ## Screenshots
 
-![Github actions](images/GithubActions.png)
+![Github actions](images/GithubActions.PNG)
 
 ![help license browser page](images/pages/licenseBrowser.png)
 
