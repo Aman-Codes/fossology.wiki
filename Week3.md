@@ -12,7 +12,15 @@
 
 - Added third party licenses page
 
-## Screenshot of added pages
+- Added error 404 page
+
+- Integrated GitHub actions for CI/CD test
+
+- Added create folder page
+
+## Screenshots
+
+![Github actions](images/GithubActions.png)
 
 ![help license browser page](images/pages/licenseBrowser.png)
 
@@ -30,6 +38,10 @@
 
 ![logout page](images/pages/login/logout.png)
 
+![Error 404 page](images/pages/Error404.png)
+
+![Create Folder page](images/pages/Folder/CreateFolder.png)
+
 ## Pull requests
 
 - [feat(licenseBrowser): add license browser page](https://github.com/fossology/FOSSologyUI/pull/19)
@@ -43,3 +55,9 @@
 - [feat(wiki-link): add fossology wiki link](https://github.com/fossology/FOSSologyUI/pull/30)
 
 - [feat(thirdPartyLicense): add third party licenses](https://github.com/fossology/FOSSologyUI/pull/31)
+
+- [fix(404): redirect to home page if page not found](https://github.com/fossology/FOSSologyUI/pull/35)
+
+- [feat(CI/CD): add github actions for CI/CD test](https://github.com/fossology/FOSSologyUI/pull/37)
+
+- [feat(folder): add create folder page](https://github.com/fossology/FOSSologyUI/pull/45)
