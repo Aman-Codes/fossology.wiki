@@ -1,4 +1,4 @@
-# Week 3 Report
+# Week 3 Report (June 21 - June 28)
 
 - Added license browser page
 

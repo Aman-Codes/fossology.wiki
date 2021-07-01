@@ -1,4 +1,4 @@
-# Week 2 Report
+# Week 2 Report (June 14 - June 21)
 
 - Added CONTRIBUTING.md file
 

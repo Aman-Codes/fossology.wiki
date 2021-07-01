@@ -1,4 +1,4 @@
-# Week 1 Report
+# Week 1 Report (June 7 - June 14)
 
 - Created wireframes of different colour scheme
 - Had discussions on wireframe
