@@ -18,6 +18,8 @@
 
 ![move folder page](images/pages/Folder/MoveFolder.png)
 
+![folder navigation page](images/pages/FolderNavigation.png)
+
 ## Pull requests
 
 - [feat(folder): add delete folder page](https://github.com/fossology/FOSSologyUI/pull/49)
@@ -31,3 +33,11 @@
 - [feat(folder): add move upload or folder](https://github.com/fossology/FOSSologyUI/pull/54)
 
 - [feat(folder): add unlink upload or folder](https://github.com/fossology/FOSSologyUI/pull/55)
+
+- [feat(ui): add dynamic pages](https://github.com/fossology/FOSSologyUI/pull/56)
+
+- [fix(UI): open link in new tab and fix heading](https://github.com/fossology/FOSSologyUI/pull/66)
+
+- [feat(folder-navigation): add folder tree view](https://github.com/fossology/FOSSologyUI/pull/60)
+
+- [feat(linter): add airbnb style guide](https://github.com/fossology/FOSSologyUI/pull/72#issue-683109955)
