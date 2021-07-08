@@ -6,9 +6,7 @@ We are following the [Airbnb JavaScript Style Guide](https://airbnb.io/javascrip
 
 ## Before making any pull request one should:
 
-- Run `yarn js:fix` to fix all auto fixable ESlint errors and warnings
-
-- Run `yarn test:js` to test that all the errors and warnings
+- Run `yarn fix:all` to fix all auto fixable errors and warnings
 
 - Run `yarn test` to run all react test
 
