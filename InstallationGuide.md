@@ -11,6 +11,7 @@
 - Lookout for "Allowed origins for REST API"
 - Set the value to "http://localhost:3000"
 
+![image](https://user-images.githubusercontent.com/54680709/124949150-f183db80-e02e-11eb-8c5f-757a7a321d88.png)
 
 ## Installation Steps :walking:
 
@@ -69,12 +70,22 @@ upstream  https://github.com/fossology/FOSSologyUI.git (push)
 
 ### 4. Run it :checkered_flag:
 
+Using Yarn (preferable)
 ```sh
 # To install all the dependencies
 yarn install
 
 # To start the application
 yarn start
+```
+
+OR using NPM
+```sh
+# To install all the dependencies
+npm install
+
+# To start the application
+npm start
 ```
 The React application will start on port 3000.
 Go to: http://localhost:3000
