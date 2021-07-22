@@ -1,6 +1,6 @@
 # Week 1 Report
 
-- Created wireframes of different color scheme
+- Created wireframes of different colour scheme
 - Had discussions on wireframe
 - Finalized the wireframe
 - Decided the libraries to be used
@@ -14,30 +14,52 @@
 ```
 |-- public
 |-- src
-      |-- api // lists all the API functions
-      |-- assets // contains all static assets like images
+      |-- api
+      |-- assets
             |-- [+] images
             |-- [+] fonts
-      |-- components // shared elements that can be used by all the pages
+      |-- components
             |-- Header
             |-- Footer
-            |-- [+]
             |-- Widgets
-                  |-- [+] Buttons
+                  |-- Buttons
                         |-- [+] tests
-                        |-- index.js
-      |-- constants // list of all the constants like endpoints
+                        |-- index.jsx
+      |-- constants
             |-- endpoints.js
-      |-- pages // the actual pages to be displayed
-      |-- services // defines all the API services
-      |-- shared // shared helper components
-      |-- styles // all the CSS styling files
+            |-- externalLinks.js
+            |-- routes.js
+      |-- pages
+            |-- Browse
+                  |-- index.jsx
+      |-- [+] services
+      |-- [+] shared
+      |-- [+] styles
       |-- App.js
       |-- Routes.js
-      |-- index.js // entrypoint      
+      |-- index.jsx
 |-- package.json
 ```
+**Note**: `[+]` indicates folder 
 
-## Pull requests
+* **Api**: Contains the list of all the API functions.
+* **Assets**: Holds all the static assets like images and fonts.
+* **Components**: Consists of shared elements that can be used by all the pages such as header and footer. Widgets sub folder contains helper components such as Button, Input Container, Image etc.
+* **Constants**: Includes all the application wide constants like API endpoints and the list of all the routes.
+* **Pages**: Consists of all the pages to be displayed.
+* **Services**: Defines all the API services.
+* **Shared**: Contains application wide utility functions like auth helpers, storage helpers, date helpers etc. It also carry 3 types of auth guards, public layout, private layout and admin layout.
+* **Styles**: This folder contains mainly three files:
+    * Theme: It consists of all the variables related to themes such as primary-color, secondary-color, primary-text etc.
+    * GlobalStyle.js: It consists of all the css related to theme.
+    * global.css: It consists of all the default css such as spacing.
+* **App.jsx**: This file is used for application wide state and style managements. It includes theme provider, global styles and imports of all the external CSS libraries.
+* **Routes.js**: maps all the url routes to the JSX components
+* **index.jsx**: the entry point of the application
+
+
+## Contributions
+
+- [Wireframes](https://github.com/Aman-Codes/fossology/wiki/Wireframes)
 
 - [feat(structure): add folder structure](https://github.com/fossology/FOSSologyUI/pull/2)
