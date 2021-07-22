@@ -1,12 +1,28 @@
-# Week 4 Report (June 28 - July 5)
+# Week 4 Report
 
 - Added delete folder page
 
 - Integrated `/users/self` API
 
+- Display username in the user dropdown
+
 - Added edit folder page
 
 - Added move folder page
+
+- Added error checks in API call on the search page
+
+- Fixed duplicate CSS ids on the search page
+
+- Added unlink folder or upload page
+
+- Fixed headings and open external links in new tab
+
+- Added folder navigation component
+
+- Integrated the Airbnb style guide
+
+- Updated Eslint and Prettier to enforce Airbnb style guide
 
 ## Screenshot of added pages
 

@@ -1,20 +1,20 @@
-# Week 5 Report (July5 - July 12)
+# Week 5 Report
 
-- Added create group page
+- Added create a group page
 
 - Added delete user page
 
 - Added schedule analysis page
 
-- Removed duplicate Api functions
+- Removed duplicate API functions
 
-- Logout user when token is revoked
+- Logout user on token revocation 
 
-- Add auth gaurd for admin pages (added admin layout)
+- Added auth guard for admin pages (added admin layout)
 
 - Added prettier check to GitHub actions
 
-- Add storybook initial setup
+- Added initial setup of storybook
 
 - Fixed header on small screen size
 

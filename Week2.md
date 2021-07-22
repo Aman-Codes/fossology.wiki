@@ -1,10 +1,10 @@
-# Week 2 Report (June 14 - June 21)
+# Week 2 Report
 
 - Added CONTRIBUTING.md file
 
-- Added bug_report.md, feature_request.md and PULL_REQUEST_TEMPLATE.md files
+- Added `bug_report.md`, `feature_request.md` and `PULL_REQUEST_TEMPLATE.md` files
 
-- Created a routes.js file inside constant folder for url mapping
+- Created a routes.js file inside the constant folder for URL mapping
 
 - Added Eslint for static code analysis
 

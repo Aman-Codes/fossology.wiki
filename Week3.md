@@ -1,16 +1,16 @@
-# Week 3 Report (June 21 - June 28)
+# Week 3 Report
 
 - Added license browser page
 
-- Added the login mechanism (login page, error alert, conditional login form, saving JWT tokens in cookie)
+- Added the login mechanism (login page, error alert, conditional login form, saving JWT tokens in a cookie)
 
 - Made cookie storage secure by adding `sameSite: 'strict'` and `secure: true` in cookies
 
 - Added upload instructions page
 
-- Added fossology documentation wiki link
+- Added the Fossology documentation wiki link
 
-- Added third party licenses page
+- Added third-party licenses page
 
 - Added error 404 page
 

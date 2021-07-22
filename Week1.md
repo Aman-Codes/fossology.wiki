@@ -1,6 +1,6 @@
-# Week 1 Report (June 7 - June 14)
+# Week 1 Report
 
-- Created wireframes of different colour scheme
+- Created wireframes of different color scheme
 - Had discussions on wireframe
 - Finalized the wireframe
 - Decided the libraries to be used
