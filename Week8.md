@@ -30,4 +30,4 @@
 
 - [fix(nameInitials): add null check in name initials function](https://github.com/fossology/FOSSologyUI/pull/140)
 
-- [feat(fossology-version): use fossology version from info API ](https://github.com/fossology/FOSSologyUI/pull/141)
+- [feat(fossology-version): use fossology version from info API](https://github.com/fossology/FOSSologyUI/pull/141)
