@@ -34,7 +34,7 @@
 
 - [fix(login-form): add border to form in dark theme](https://github.com/fossology/FOSSologyUI/pull/143)
 
-- [feat(copyright): add copyright table #147](https://github.com/fossology/FOSSologyUI/pull/147)
+- [feat(copyright): add copyright table](https://github.com/fossology/FOSSologyUI/pull/147)
 
 - [feat(report): add export report option on browse page](https://github.com/fossology/FOSSologyUI/pull/150)
 
